@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.title{
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    background-color: #232F3E;
+    color: white;
+    padding: 1vh;
+}
+img{
+    border-radius: 50%;
+    object-fit: cover;
+    height: 165px;
+    width: 165px;
+}
+.choices{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3vw;
+    margin-top: 5vh;
+}
+.choice{
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 185px;
+    width: 185px;
+}
+.choice:hover{
+    background-color: #131921;
+    cursor: pointer;
+}
+.score-board{
+    display: flex;
+    /* justify-content: center; */
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border: 1px solid black;
+    margin-left: 36vw;
+    background-color: black;
+    width: 28vw;
+    /* margin-top: 5vh; */
+}
+.user{
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+}
+.score{
+    /* border: 1px solid black; */
+    padding: 2vh;
+    /* gap: 2vw; */
+    /* margin-left: 3vw; */
+    color: white;
+}
+.player-score, .comp-score{
+    font-size: 50px;
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+.ply{
+    border-right: 1px solid white;
+    padding-left: 3vw;
+    padding-right: 3vw;
+}
+.sc{
+    background-color: #262F40;
+    color: white;
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    text-align: center;
+    width: 28.1vw;
+    margin-left: 36vw;
+    border: 1px solid white;
+}
+.scorescore{
+    margin-top: 5vh;
+}
+#msg{
+    padding: 2vh;
+    background-color: black;
+    border: 1px solid black;
+    border-radius: 20px;
+    color: white;
+    font-size: x-large;
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    width: 20vw;
+    /* display: inline; */
+    margin-left: 38.5vw;
+    margin-top: 5vh;
+}
